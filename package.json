@@ -1,0 +1,12 @@
+{
+  "name": "repoforge-ai-assistant",
+  "version": "1.0.0",
+  "description": "RepoForge AI Assistant Backend Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
